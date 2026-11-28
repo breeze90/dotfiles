@@ -107,6 +107,9 @@ rules:
   - DOMAIN-SUFFIX,oaistatic.com,Proxy
   - DOMAIN-SUFFIX,oaiusercontent.com,Proxy
 
+  # OpenRouter
+  - DOMAIN-SUFFIX,openrouter.ai,Proxy
+
   # Gemini
   - DOMAIN-SUFFIX,gemini.google.com,Proxy
   - DOMAIN-SUFFIX,generativelanguage.googleapis.com,Proxy
