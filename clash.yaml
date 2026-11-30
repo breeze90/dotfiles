@@ -120,6 +120,7 @@ rules:
   # Clash Royale + Brawl Stars (Supercell)
   - DOMAIN-SUFFIX,clashroyale.com,Proxy
   - DOMAIN-SUFFIX,clashroyaleapp.com,Proxy
+  - DOMAIN-SUFFIX,royaleapi.com,Proxy
   - DOMAIN-SUFFIX,brawlstars.com,Proxy
   - DOMAIN-SUFFIX,brawlstarsgame.com,Proxy
   - DOMAIN-SUFFIX,supercell.com,Proxy
