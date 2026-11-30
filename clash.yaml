@@ -110,6 +110,9 @@ rules:
   # OpenRouter
   - DOMAIN-SUFFIX,openrouter.ai,Proxy
 
+  # Strong
+  - DOMAIN-SUFFIX,strong.app,Proxy
+
   # Gemini
   - DOMAIN-SUFFIX,gemini.google.com,Proxy
   - DOMAIN-SUFFIX,generativelanguage.googleapis.com,Proxy
