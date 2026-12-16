@@ -369,6 +369,9 @@ rules:
   # Axios
   - DOMAIN-SUFFIX,axios.com,Proxy
 
+  # Skymail
+  - DOMAIN-SUFFIX,skymail.de,Proxy
+
   # WebRTC STUN (точечно, без blanket google.com / cloudflare.com)
   - DOMAIN-SUFFIX,stun.cloudflare.com,Proxy
   - DOMAIN-SUFFIX,stun.twilio.com,Proxy
